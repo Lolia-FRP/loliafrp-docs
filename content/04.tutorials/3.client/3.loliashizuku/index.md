@@ -21,9 +21,14 @@ LoliaShizuku 是一款基于 Wails v2 框架构建的跨平台桌面应用，后
 
 ## 快速开始
 
-### 直接下载使用
+前往 [网页控制台](https://dash.lolia.link/dash/downloads) 或 [GitHub Releases](https://github.com/Mxmilu666/LoliaShizuku/releases) 下载对应平台的最新版本，安装或解压后直接运行即可。按使用流程分步查阅：
 
-前往 [网页控制台](https://dash.lolia.link/dash/downloads) 或  [GitHub Releases](https://github.com/Mxmilu666/LoliaShizuku/releases) 下载对应平台的最新版本，解压后直接运行即可
+1. [下载与安装](/tutorials/client/loliashizuku/install)：下载本体并完成 OAuth 账号登录
+2. [安装 frpc](/tutorials/client/loliashizuku/install-frpc)：切换镜像源并下载安装 `frpc` 核心
+3. [创建和编辑隧道](/tutorials/client/loliashizuku/tunnels)：新建隧道或修改基础参数与高级配置
+4. [启动隧道](/tutorials/client/loliashizuku/run)：启动隧道、查看运行日志与停止进程
+
+各页面完整字段与细节说明见[桌面端功能](/references/gui/loliashizuku/usage)。
 
 ## frpc 本地文件结构
 
